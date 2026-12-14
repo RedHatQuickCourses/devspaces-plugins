@@ -9,7 +9,7 @@ Dev Spaces detects files inside the `.vscode` folder, parses the JSON file for p
 
 == Lab: Enable Automatic Installation of IDE Extensions
 
-. Ensure that you have configured Dev Spaces to retrieve extensions from the public Open VSX registry (`https://open-vsx.org`)[window=_blank]). Complete the hands-on lab in the previous section.
+. Ensure that you have configured Dev Spaces to retrieve extensions from the public Open VSX registry (https://open-vsx.org[Open VSX, window=_blank]). Complete the hands-on lab in the previous section.
 
 . Inspect the Git repository for a sample React front-end application at https://github.com/rsriniva/devspaces-plugins-demo[window=_blank]. Review the `devfile.yaml` file to understand how the workspace environment is configured.
 
